@@ -1,4 +1,4 @@
-# Vector Spaces, R⁴, and Quaternions — Quick Reference
+# Ultimate Cheat Sheet: Vector Spaces, R⁴, and Quaternions
 
 ## 1. Vector Space
 - **Definition:** Set of vectors closed under addition & scalar multiplication.
@@ -11,7 +11,8 @@
 - **Definition:** 4D real vectors `(x1, x2, x3, x4)`
 - **Operations:**
   - **Addition:** `(x1,x2,x3,x4) + (y1,y2,y3,y4) = (x1+y1, x2+y2, x3+y3, x4+y4)`
-  - **Scalar multiplication:**
+  - **Scalar multiplication:** `a * (x1,x2,x3,x4) = (a*x1, a*x2, a*x3, a*x4)`
+- **Visualization:**
 
 ---
 
