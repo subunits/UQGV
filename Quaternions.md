@@ -12,7 +12,6 @@
 - **Operations:**
   - **Addition:** `(x1,x2,x3,x4) + (y1,y2,y3,y4) = (x1+y1, x2+y2, x3+y3, x4+y4)`
   - **Scalar multiplication:** `a * (x1,x2,x3,x4) = (a*x1, a*x2, a*x3, a*x4)`
-- **Visualization:**
 
 ---
 
